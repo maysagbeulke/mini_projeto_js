@@ -47,6 +47,7 @@ switch(escolhaMenu) {
     case "4":
         //console.log("entrei no case4");
         cadastrarLivro();
+        //listarLivros();
         break;
 
 

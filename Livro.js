@@ -1,10 +1,10 @@
 class Livro {
-    constructor(titulo, autor, categoria, numeroDePaginas, disponibilidade) {
+    constructor(titulo, autor, categoria, paginas, disponivel) {
         this.titulo = titulo;
         this.autor = autor;
         this.categoria = categoria;
-        this.numeroDePaginas = numeroDePaginas;
-        this.disponibilidade = disponibilidade;
+        this.paginas = paginas;
+        this.disponivel = disponivel;
     }
 }
 
