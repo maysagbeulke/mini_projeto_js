@@ -2,10 +2,12 @@ const prompt = require('prompt-sync')();
 const {listarLivros} = require("./listarLivros");
 const {buscarLivros} = require("./buscarLivros");
 const {listarDisponiveis} = require("./listarDisponiveis");
+const {cadastrarLivro} = require("./cadastrarLivro");
+
 
 
 let escolhaMenu;
-let titulo;
+//let titulo;
 
 //do {
 console.log("=============================");
@@ -35,12 +37,19 @@ switch(escolhaMenu) {
         break;
     case "2":
         console.log("entrei no case2");
+        const titulo = prompt("Digite um título: ");
         buscarLivros(titulo);
         break;
     case "3":
         console.log("entrei no case3");
         listarDisponiveis();
         break;
+    case "4":
+        console.log("entrei no case4");
+        cadastrarLivro();
+        break;
+
+
 
 
 
