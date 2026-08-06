@@ -1,42 +1,11 @@
 const prompt = require('prompt-sync')();
 const {listarLivros} = require("./listarLivros");
+const {buscarLivros} = require("./buscarLivros");
+const {listarDisponiveis} = require("./listarDisponiveis");
+
 
 let escolhaMenu;
-
-var livros =[
-  {
-    titulo: "Anne de Green Gables",
-    autor: "L.M.Montgomery",
-    categoria: "romance",
-    numeroDePaginas:350,
-    disponibilidade: true
-  },
-  {
-   titulo: "Um Estudo em Vermelho",
-    autor: "Arthur Conan Doyle",
-    categoria: "policial",
-    numeroDePaginas:176,
-    disponibilidade: false
-  }
-];
-
-/*function listarLivros() {
-    console.log("entreiListarLivro");
-    //console.log("tamanho array biblioteca",biblioteca.length);
-    for(let indice = 0; indice < biblioteca.length; indice++) {
-        console.log("Título           : " , biblioteca[indice].titulo.toUpperCase());
-        console.log("Autor            : " , biblioteca[indice].autor);
-        console.log("Categoria        : " , biblioteca[indice].categoria);
-        console.log("Número de páginas: " , biblioteca[indice].numeroDePaginas);
-        if (biblioteca[indice].disponibilidade == true) {
-            console.log("Disponibilidade  :  Sim");
-        } else {
-            console.log("Disponibilidade  :  Não");
-        }
-        //console.log("Disponibilidade  : " , biblioteca[indice].disponibilidade);
-        console.log("------------------------------------------------------");
-    }
-}*/
+let titulo;
 
 //do {
 console.log("=============================");
@@ -62,8 +31,17 @@ switch(escolhaMenu) {
         break;
     case "1":
         console.log("entrei no case1");
-        listarLivros(livros);
+        listarLivros();
         break;
+    case "2":
+        console.log("entrei no case2");
+        buscarLivros(titulo);
+        break;
+    case "3":
+        console.log("entrei no case3");
+        listarDisponiveis();
+        break;
+
 
 
     default:
