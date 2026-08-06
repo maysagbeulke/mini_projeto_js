@@ -23,29 +23,29 @@ console.log("7- Extrair estatísticas");
 console.log("0- Sair");
 
 escolhaMenu = prompt("Escolha a opção: ");
-console.log(escolhaMenu);
-console.log(typeof escolhaMenu);
-console.log(escolhaMenu.length);
+//console.log(escolhaMenu);
+//console.log(typeof escolhaMenu);
+//console.log(escolhaMenu.length);
 
 switch(escolhaMenu) {
     case "0":
         console.log("entrei no case0");
         break;
     case "1":
-        console.log("entrei no case1");
+        //console.log("entrei no case1");
         listarLivros();
         break;
     case "2":
-        console.log("entrei no case2");
+        //console.log("entrei no case2");
         const titulo = prompt("Digite um título: ");
         buscarLivros(titulo);
         break;
     case "3":
-        console.log("entrei no case3");
+        //console.log("entrei no case3");
         listarDisponiveis();
         break;
     case "4":
-        console.log("entrei no case4");
+        //console.log("entrei no case4");
         cadastrarLivro();
         break;
 

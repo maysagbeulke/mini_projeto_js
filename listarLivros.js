@@ -3,7 +3,11 @@ const {dadosLivros} = require("./dadosLivros");
 
 function listarLivros() {
 
+    console.log("-------------------------------------------");
+    console.log('Lista de livros: ');
+    console.log("-------------------------------------------");
     for (let indice = 0; indice < dadosLivros.length; indice++) {
+        
         console.log("Título           :", dadosLivros[indice].titulo.toUpperCase());
         console.log("Autor            :", dadosLivros[indice].autor);
         console.log("Categoria        :", dadosLivros[indice].categoria);

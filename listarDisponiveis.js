@@ -1,26 +1,12 @@
 const {Livro} = require("./Livro");
+const {dadosLivros} = require("./dadosLivros");
+
 
 function listarDisponiveis() {
-     const livros = [
-    new Livro(
-        "Anne de Green Gables",
-        "L.M. Montgomery",
-        "Romance",
-        350,
-        true
-    ),
-    new Livro(
-        "Um Estudo em Vermelho",
-        "Arthur Conan Doyle",
-        "Policial",
-        176,
-        true
-    )
-    ];
-    console.log("enteri no listar disponiveis");
-const livrosDisponiveis = livros.filter((livros) => livros.disponibilidade == true);
+   
+const livrosDisponiveis = dadosLivros.filter((livros) => livros.disponivel == true);
    console.log("-------------------------------------------");
-   console.log('Livros disponiveis: ');
+   console.log('Livros disponíveis: ');
    console.log("-------------------------------------------");
 
 for (let indice = 0; indice < livrosDisponiveis.length; indice++) {
@@ -28,8 +14,8 @@ for (let indice = 0; indice < livrosDisponiveis.length; indice++) {
 
         console.log("Autor            :", livrosDisponiveis[indice].autor);
         console.log("Categoria        :", livrosDisponiveis[indice].categoria);
-        console.log("Número de páginas:", livrosDisponiveis[indice].numeroDePaginas);
-         if (livrosDisponiveis[indice].disponibilidade == true) {
+        console.log("Número de páginas:", livrosDisponiveis[indice].paginas);
+         if (livrosDisponiveis[indice].disponivel == true) {
             console.log("Disponibilidade  :  Sim");
         } else {
             console.log("Disponibilidade  :  Não");
