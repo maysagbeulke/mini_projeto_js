@@ -70,3 +70,6 @@ const dadosLivros =[
     disponivel: true
    }
 ];
+module.exports = {
+    dadosLivros
+};

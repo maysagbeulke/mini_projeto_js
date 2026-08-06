@@ -18,7 +18,6 @@ function buscarLivros(titulo) {
         true
     )
     ];
- console.log("entrei buscar livros");
 
   const listaLivros = livros.filter((livro) => livro.titulo == titulo);
   console.log("-------------------------------------------");
