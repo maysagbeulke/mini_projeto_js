@@ -3,11 +3,14 @@ const {listarLivros} = require("./listarLivros");
 const {buscarLivros} = require("./buscarLivros");
 const {listarDisponiveis} = require("./listarDisponiveis");
 const {cadastrarLivro} = require("./cadastrarLivro");
+const {realizarEmprestimo} = require("./realizarEmprestimo");
+
+
 
 
 
 let escolhaMenu;
-//let titulo;
+let titulo;
 
 //do {
 console.log("=============================");
@@ -37,7 +40,7 @@ switch(escolhaMenu) {
         break;
     case "2":
         //console.log("entrei no case2");
-        const titulo = prompt("Digite um título: ");
+        titulo = prompt("Digite um título: ");
         buscarLivros(titulo);
         break;
     case "3":
@@ -47,6 +50,12 @@ switch(escolhaMenu) {
     case "4":
         //console.log("entrei no case4");
         cadastrarLivro();
+        //listarLivros();
+        break;
+    case "5":
+        //console.log("entrei no case5");
+        titulo = prompt("Digite um título: ");
+        realizarEmprestimo(titulo);
         //listarLivros();
         break;
 

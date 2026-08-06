@@ -18,9 +18,9 @@ for (let indice = 0; indice < listaLivros.length; indice++) {
         console.log("Categoria        :", listaLivros[indice].categoria);
         console.log("Número de páginas:", listaLivros[indice].paginas);
          if (listaLivros[indice].disponivel == true) {
-            console.log("Disponibilidade  :  Sim");
+            console.log("Disponibilidade  : Sim");
         } else {
-            console.log("Disponibilidade  :  Não");
+            console.log("Disponibilidade  : Não");
         }
        
         console.log("-------------------------------------------");

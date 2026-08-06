@@ -39,28 +39,28 @@ const dadosLivros =[
     autor: "Lucas Pereira",
     categoria: "Ferramentas",
     paginas: 170,
-    disponível: true
+    disponivel: true
  },
  {
     titulo: "Node.js na Prática", 
     autor: "Eduardo Martins",
     categoria: "Programação",
     paginas: 360,
-    disponível: true
+    disponivel: true
   },
   {
     titulo: "UX Design",
     autor: "Patrícia Alves",
     categoria: "Design",
     paginas: 220,
-    disponível: false
+    disponivel: false
    },
    {
     titulo: "Angular Completo",
     autor: "Roberto Santos",
     categoria: "Programação", 
     paginas: 430, 
-    disponível: true
+    disponivel: true
    },
    {
     titulo: "React para Web",

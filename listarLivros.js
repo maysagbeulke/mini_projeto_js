@@ -13,9 +13,9 @@ function listarLivros() {
         console.log("Categoria        :", dadosLivros[indice].categoria);
         console.log("Número de páginas:", dadosLivros[indice].paginas);
          if (dadosLivros[indice].disponivel == true) {
-            console.log("Disponibilidade  :  Sim");
+            console.log("Disponibilidade  : Sim");
         } else {
-            console.log("Disponibilidade  :  Não");
+            console.log("Disponibilidade  : Não");
         }
        
         console.log("-------------------------------------------");
