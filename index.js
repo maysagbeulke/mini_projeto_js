@@ -14,8 +14,8 @@ do {
     console.log("=============================");
     console.log("SISTEMA DE BIBLIOTECA");
     console.log("=============================");
-    console.log("1-Listar livros");
-    console.log("2-Buscar livro");
+    console.log("1- Listar livros");
+    console.log("2- Buscar livro");
     console.log("3- Listar livros diponíveis");
     console.log("4- Cadastrar livro");
     console.log("5- Realizar empréstimo");
