@@ -31,17 +31,21 @@ Foram criados os seguintes conceitos:
 
 ## Estrutura do projeto
 
-- |- index.js
-- |- listarLivros.js
-- |- buscarLivros.js
-- |- listarDisponiveis.js
-- |- cadastrarLivro.js
-- |- realizarEmprestimo.js
-- |- realizarDevolucao.js
-- |- exibirEstatisticas.js
-- |- dadosLivros.js
-- |- Livro.js
-- |- README.md
-- |- package.json
+```text
+│
+├── index.js
+├── listarLivros.js
+├── buscarLivros.js
+├── listarDisponiveis.js
+├── cadastrarLivro.js
+├── realizarEmprestimo.js
+├── realizarDevolucao.js
+├── exibirEstatisticas.js
+├── dadosLivros.js
+├── Livro.js
+├── README.md
+└── package.json
+```
+
 
 
