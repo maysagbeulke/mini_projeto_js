@@ -5,6 +5,7 @@ const {listarDisponiveis} = require("./listarDisponiveis");
 const {cadastrarLivro} = require("./cadastrarLivro");
 const {realizarEmprestimo} = require("./realizarEmprestimo");
 const {realizarDevolucao} = require("./realizarDevolucao");
+const {exibirEstatisticas} = require("./exibirEstatisticas");
 
 let escolhaMenu;
 let titulo;
@@ -44,9 +45,12 @@ do {
             titulo = prompt("Digite um título: ");
             realizarEmprestimo(titulo);
             break;
-            case "6":
+        case "6":
             titulo = prompt("Digite um título: ");
             realizarDevolucao(titulo);
+            break;
+        case "7":
+            exibirEstatisticas();
             break;
 
         default:
